@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🤫 Página não encontrada | Poções e Soluções</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- STEP 1 — MINISTRY INTERROGATION MODAL -->
+  <!-- ══════════════════════════════════════ -->
+  <div id="ministry-overlay">
+    <div class="ministry-card">
+      <span class="ministry-seal">🏛️</span>
+      <div class="ministry-badge">⚡ Controle de Substâncias Mágicas</div>
+      <h2>Interrogatório <em>Oficial</em><br>do Ministério da Magia</h2>
+      <p>
+        Antes de prosseguir, precisamos verificar suas intenções.<br>
+        Responda com honestidade — ou com criatividade:
+        <br><br>
+        <strong style="color: var(--text-light);">
+          "Você trabalha para o Controle de Substâncias Ilegais do Ministério da Magia?"
+        </strong>
+      </p>
+      <div class="ministry-buttons">
+        <button class="btn-ministry-yes" id="btn-yes-ministry" onclick="ministryYes()">
+          🏛️ Sim, sou do Ministério
+        </button>
+        <button class="btn-ministry-no" id="btn-no-ministry" onclick="ministryNo()">
+          🤞 Não, JURO.
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- STEP 2 — PASSWORD SCREEN               -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="password-overlay">
+    <div class="password-card">
+      <span class="password-icon">🔐</span>
+      <h2>Área Restrita</h2>
+      <p>Você sabe como abrir o mapa do maroto?<br>Digite a senha secreta para continuar...</p>
+
+      <div class="password-input-wrap">
+        <input type="password" id="secret-password-input" placeholder="Senha mágica..." autocomplete="off">
+      </div>
+      <div class="password-error" id="password-error">
+        🪄 Senha incorreta! Tente algo mais... elaborado.
+      </div>
+      <button class="btn-enter" id="btn-check-password" onclick="checkPassword()">
+        Entrar ✦
+      </button>
+      <p class="hint-text">Dica: dois palavras que toda bruxa sabe fazer, mas ninguém faz direito.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- STEP 3 — POTION PAGE                   -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="potion-page">
+
+    <!-- Header -->
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo" id="nav-logo-poly">
+          <span class="logo-main">🔮 Poções &amp; Soluções</span>
+          <span class="logo-sub">Desde 1867 · Beco da Última Saída</span>
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html#inicio" id="link-inicio-poly">Início</a></li>
+            <li><a href="index.html#produtos" id="link-produtos-poly">Poções</a></li>
+            <li><a href="index.html#historia" id="link-historia-poly">Nossa História</a></li>
+            <li><span class="nav-badge-secret">🤫 Área Secreta</span></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <div class="poly-hero">
+      <div class="hero-sparkles" id="poly-sparkles"></div>
+      <div class="hero-content" style="position: relative; z-index: 2;">
+        <div class="secret-warning-badge">Seção Confidencial · Acesso Restrito</div>
+        <h1>Poção Polissuco</h1>
+        <p class="poly-hero-subtitle">
+          A mais controversa e cobiçada poção de transformação do mundo bruxo.<br>
+          <em style="color: var(--text-dim);">Disponível exclusivamente para BRUXAS.</em>
+        </p>
+      </div>
+    </div>
+
+    <!-- Product Section -->
+    <section class="poly-product">
+      <div class="poly-product-grid">
+
+        <!-- Image Side -->
+        <div class="poly-image-side">
+          <div class="poly-image-frame" id="poly-image-frame">
+            <div class="poly-bubble"
+              style="width:80px; height:80px; top:10%; left:5%; --dur:4s; --delay:0s; opacity:0.3;"></div>
+            <div class="poly-bubble"
+              style="width:50px; height:50px; bottom:15%; right:8%; --dur:5s; --delay:1s; opacity:0.25;"></div>
+            <div class="poly-bubble"
+              style="width:30px; height:30px; top:60%; left:15%; --dur:3.5s; --delay:0.5s; opacity:0.2;"></div>
+            <img id="poly-potion-img" class="poly-potion-img" src="/images/polissuco.png"
+              alt="Poção Polissuco - frasco borbulhante de cor verde e acinzentado"
+              onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22300%22 viewBox=%220 0 200 300%22><text y=%22150%22 font-size=%22120%22 text-anchor=%22middle%22 x=%22100%22>🧫</text></svg>';">
+          </div>
+          <p class="poly-image-caption">⚗️ Aparência pode variar de acordo com o doador de cabelo</p>
+        </div>
+
+        <!-- Info Side -->
+        <div class="poly-info-side">
+          <div class="poly-tag">✦ Edição Limitada &amp; Secreta</div>
+
+          <h2>Poção Polissuco</h2>
+
+          <div class="poly-price-area">
+            <div>
+              <div class="poly-price">10.000</div>
+              <div class="poly-price-label">moedas de ouro</div>
+            </div>
+            <div class="poly-installment">
+              💰 Parcelamos em<br>10x de 1.000 galeões
+            </div>
+          </div>
+
+          <div class="poly-description">
+            <p>
+              Cansada de não saber o que os goblins conversam quando estão sozinhos?
+              Precisa ir àquela reunião chata do Ministério, mas prefere ficar em casa
+              testando feitiços de cabelo? Nós temos a solução.
+            </p>
+          </div>
+
+          <div class="poly-features">
+            <div class="poly-feature-item">
+              <span class="feat-icon">🔄</span>
+              <span><strong style="color: var(--text-light);">O que faz:</strong> Permite que você assuma a forma de
+                qualquer pessoa por uma hora completa.</span>
+            </div>
+            <div class="poly-feature-item">
+              <span class="feat-icon">⏱️</span>
+              <span><strong style="color: var(--text-light);">Duração:</strong> Exatamente 1 hora. Não é possível
+                prorrogar sem nova dose.</span>
+            </div>
+            <div class="poly-feature-item">
+              <span class="feat-icon">💇</span>
+              <span><strong style="color: var(--text-light);">Ingrediente essencial:</strong> Um cabelo da pessoa alvo.
+                Cuide da higiene capilar alheia.</span>
+            </div>
+            <div class="poly-feature-item">
+              <span class="feat-icon">⚠️</span>
+              <span><strong style="color: var(--text-light);">Atenção:</strong> Não funciona com Animagi,
+                Metamorfomágicos e ex-namorados. (Testamos. Foi estranho.)</span>
+            </div>
+          </div>
+
+          <button class="btn-buy-poly" id="btn-buy-polissuco" onclick="buyPolissuco()">
+            <span>Comprar Agora</span>
+          </button>
+
+          <p class="poly-disclaimer">
+            ⚠️ Poções &amp; Soluções não se responsabiliza por transformações involuntárias em animais,<br>
+            escândalos no Ministério da Magia ou casamentos acidentais.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section">
+      <h2>⭐ Avaliações de Clientes</h2>
+      <p class="reviews-subtitle">Opiniões reais de compradores reais. (Identidades protegidas por segurança mágica.)
+      </p>
+
+      <div class="reviews-grid">
+
+        <!-- Review 1 — 5 stars -->
+        <div class="review-card">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            Usei para me transformar na minha mãe e assinar uma autorização para eu ir a Hogsmeade. Funcionou
+            perfeitamente, até eu começar a gritar com o meu irmão por hábito. Recomendo fortemente amigas.
+          </p>
+          <div class="review-author">
+            <div class="review-avatar">🧑‍🦰</div>
+            <div>
+              <div class="review-name">G. Weasley</div>
+              <div class="review-date">Compra verificada · Junho de 1996</div>
+            </div>
+            <div class="review-verified">✔ Verificado</div>
+          </div>
+        </div>
+
+        <!-- Review 2 — 1 star -->
+        <div class="review-card">
+          <div class="review-stars">⭐☆☆☆☆</div>
+          <p class="review-text">
+            Tentei me transformar na Fleur Delacour para impressionar uma garota. Esqueci que ela é parte Veela. O DNA
+            misturou errado, ganhei asas de galinha e minha namorada tentou me transformar em um ensopado. Quero meu
+            reembolso em galeões!
+          </p>
+          <div class="review-author">
+            <div class="review-avatar">🧙‍♀️</div>
+            <div>
+              <div class="review-name">Bruxa Desesperada</div>
+              <div class="review-date">Compra verificada · Dezembro de 1994</div>
+            </div>
+            <div class="review-verified">✔ Verificado</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="back-to-normal">
+      <a href="index.html">← Voltar para a loja normal (sem transformações)</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-about">
+          <h4>Poções e Soluções</h4>
+          <p>Desde 1867 servindo a nobre comunidade bruxa no Beco da Última Saída com os mais puros elixires.
+            Qualidade inquestionável, ingredientes selecionados sob a luz do luar.</p>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato e Endereço</h4>
+          <ul>
+            <li>📍 Beco da Última Saída, nº 97</li>
+            <li>✉️ coruja@pocoesesolucoes.bruxo</li>
+            <li>📞 Flú: Canal 884-A</li>
+          </ul>
+        </div>
+        <div class="footer-hours">
+          <h4>Horário de Funcionamento</h4>
+          <ul>
+            <li>Segunda a Sexta: 09:00 às 18:00</li>
+            <li>Sábado: 09:00 às 13:00</li>
+            <li>Noites de Lua Cheia: Plantão Noturno</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Poções e Soluções Ltda. Área de acesso restrito. 🤫</p>
+      </div>
+    </footer>
+
+  </div><!-- #potion-page -->
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="poly-checkout-modal">
+    <div class="modal-content">
+      <span class="modal-icon" id="poly-modal-icon">🧫</span>
+      <h3 id="poly-modal-title">Pedido Secreto Enviado!</h3>
+      <p id="poly-modal-message">
+        Sua solicitação de compra da <strong>Poção Polissuco</strong> por <strong>10.000 moedas</strong> foi
+        registrada.<br><br>
+        Robert, nossa coruja com discrição máxima (e feitiço de sigilo aplicado) entrará em contato em breve.
+        <em>Não mencione isso para seus vizinhos.</em>
+      </p>
+      <button class="btn-close" id="btn-close-poly-modal" onclick="closePolyModal()">
+        🤫 Entendido, segredo guardado
+      </button>
+    </div>
+  </div>
+
+  <script src="/js/polissuco.js"></script>
+
+</body>
+
+</html>
